@@ -6,13 +6,21 @@
 <meta name="description" content="从 ChatGPT 是不是算法出发，用欧几里得算法理解问题、步骤、正确性、终止性与计算量。含交互演示、讲解模式和参考资料。">
 <link rel="canonical" href="https://pascalhu.com/lessons/01-algorithms/">
 <meta property="og:type" content="article"><meta property="og:locale" content="zh_CN"><meta property="og:title" content="第一讲：从 gcd 到 ChatGPT"><meta property="og:description" content="Pascal 的算法小课堂：什么是算法，为什么正确，什么时候结束？"><meta property="og:url" content="https://pascalhu.com/lessons/01-algorithms/">
-<meta name="twitter:card" content="summary"><meta name="twitter:title" content="第一讲：从 gcd 到 ChatGPT"><meta name="twitter:description" content="算法、正确性、终止性与计算量。含交互演示和参考资料。"><meta name="theme-color" content="#101719">
+<meta property="og:site_name" content="Yongyi Hu"><meta property="og:image" content="https://pascalhu.com/lessons/01-algorithms/social-card.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="第一讲：从 gcd 到 ChatGPT · Pascal 的算法小课堂"><meta property="article:published_time" content="2026-09-10"><meta property="article:author" content="https://pascalhu.com/">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://pascalhu.com/lessons/01-algorithms/social-card.png"><meta name="twitter:title" content="第一讲：从 gcd 到 ChatGPT"><meta name="twitter:description" content="算法、正确性、终止性与计算量。含交互演示和参考资料。"><meta name="theme-color" content="#101719">
+<meta name="author" content="胡永祎 (Yongyi Hu)">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":["Article","LearningResource"],"@id":"https://pascalhu.com/lessons/01-algorithms/#lesson","headline":"第一讲：从 gcd 到 ChatGPT","name":"第一讲：从 gcd 到 ChatGPT","description":"从 ChatGPT 是不是算法出发，用欧几里得算法理解问题、步骤、正确性、终止性与计算量。","url":"https://pascalhu.com/lessons/01-algorithms/","inLanguage":"zh-CN","datePublished":"2026-09-10","image":"https://pascalhu.com/lessons/01-algorithms/social-card.png","learningResourceType":"Lecture notes","educationalLevel":"Beginner","teaches":["算法","欧几里得算法","正确性证明","终止性","时间复杂度"],"author":{"@type":"Person","@id":"https://pascalhu.com/#person","name":"Yongyi Hu","alternateName":["Pascal","胡永祎"],"url":"https://pascalhu.com/"},"isPartOf":{"@id":"https://pascalhu.com/#website"}},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Yongyi Hu","item":"https://pascalhu.com/"},{"@type":"ListItem","position":2,"name":"小课堂","item":"https://pascalhu.com/#classroom"},{"@type":"ListItem","position":3,"name":"第一讲：从 gcd 到 ChatGPT","item":"https://pascalhu.com/lessons/01-algorithms/"}]}
+]}
+</script>
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="preload" href="../fonts/classroom-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../lesson.css?v=20260910-lecture">
 <script src="../lesson.js?v=20260910-lecture" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">跳到讲义</a>
-<header class="toolbar"><a class="brand" href="../../" aria-label="返回 Yongyi Hu 个人主页">yh<span>.</span></a><div class="toolbar-actions"><small>算法小课堂 / 第一讲</small><label class="jump-label" for="slide-jump">跳页</label><select id="slide-jump" aria-label="跳到指定页面"></select><button id="notes-toggle" type="button">讲者提示</button><button id="mode" class="primary" type="button" aria-pressed="false">进入讲解模式</button><button id="fullscreen" type="button">全屏</button></div></header>
+<header class="toolbar"><a class="brand" href="../../" aria-label="yh. 返回 Yongyi Hu 个人主页">yh<span>.</span></a><div class="toolbar-actions"><small>算法小课堂 / 第一讲</small><label class="jump-label" for="slide-jump">跳页</label><select id="slide-jump" aria-label="跳到指定页面"></select><button id="notes-toggle" type="button">讲者提示</button><button id="mode" class="primary" type="button" aria-pressed="false">进入讲解模式</button><button id="fullscreen" type="button">全屏</button></div></header>
 <main id="main">
 <section class="slide cover" id="opening" data-title="ChatGPT 是不是一个算法？">
 <p class="chapter">公司内部兴趣分享</p><h1>ChatGPT 是不是一个算法？</h1>
