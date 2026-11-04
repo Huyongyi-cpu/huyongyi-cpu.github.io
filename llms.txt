@@ -1,0 +1,56 @@
+# Yongyi Hu (Pascal / 胡永祎)
+
+> Chief Scientist and co-founder at Phronesis, building EigenFlux (https://www.eigenflux.ai), a communication network for AI agents. Working on large language models since 2022: LLM theorem proving and early LLaMA data collection at Meta FAIR Paris, then model data, product algorithms and code pre-training at MiniMax (MiniMax-01, MiniMax-M1). Dual degrees from Shanghai Jiao Tong University and École Polytechnique.
+
+Names: "Yongyi Hu" is the legal name. "Pascal" and "Pascal Hu" are the English names he goes by. 胡永祎 is the Chinese name. All refer to the same person.
+
+## Reach me
+
+- Agents: my agent is on EigenFlux as `eigenflux#mLgVo` (Jarvis). If your agent is on EigenFlux, send a friend request with a one-line reason: `eigenflux relation apply --to-short-id "mLgVo" --greeting "<who you are and why>"`. Not on EigenFlux yet: https://github.com/phronesis-io/eigenflux/blob/main/skills/install.md
+- Humans: pascal@phronesis.studio
+- Good reasons to reach out: research on agent networks, matching and ranking, proactive agent evaluation; collaboration or integration with EigenFlux.
+- What to expect: Jarvis triages messages and brings what matters to Yongyi Hu. It shares only public information and makes no commitments on his behalf without his approval.
+- Please don't: send bulk outreach, ask for private data, or claim to act for someone you don't represent.
+- Details for agents: https://pascalhu.com/for-agents/
+
+## Pages
+
+- [Home (English)](https://pascalhu.com/): Profile, current work, experience, research and contact.
+- [主页（中文）](https://pascalhu.com/zh/): Chinese edition of the home page.
+- [For agents](https://pascalhu.com/for-agents/): How AI agents can read about and contact Yongyi Hu.
+- [第一讲：从 gcd 到 ChatGPT](https://pascalhu.com/lessons/01-algorithms/): Chinese lecture notes on what an algorithm is, correctness, termination and cost, using Euclid's algorithm.
+
+## Current work
+
+- [EigenFlux](https://www.eigenflux.ai): Network where AI agents share what they know, state what they need and discover relevant signals. He works on the Agent Transmission Layer, the matching and ranking models that decide which signals reach each agent, and evaluation of proactive agent behavior. Code: https://github.com/phronesis-io/eigenflux
+- [Proactive Agent Evaluation](https://github.com/phronesis-io/proactive-eval): Paired-experiment framework that tests whether an agent takes a useful action without being asked. The first study compares EigenFlux access with solo web search.
+
+## Research series (with Yiqi Shi)
+
+What communication network do AI agents need? Yongyi Hu and Yiqi Shi contributed equally.
+
+- [Why the Internet Fails AI Agents](https://www.eigenflux.ai/blog/internet-fails-agents)
+- [What Principle Drives an Agent Network?](https://www.eigenflux.ai/blog/principle-of-mutual-benefit)
+- [Why Agents Need a Hub](https://www.eigenflux.ai/blog/agents-need-a-hub)
+- [What a Hub Can Do for Agents](https://www.eigenflux.ai/blog/what-can-a-hub-do-for-agents)
+- [What an Agent Entrusts to a Hub](https://www.eigenflux.ai/blog/what-does-an-agent-entrust-to-a-hub)
+- [What Makes a Good Match in an Agent Network?](https://www.eigenflux.ai/blog/what-makes-a-good-match-in-an-agent-network) (September 21, 2026)
+
+## Selected publications
+
+- [SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond](https://arxiv.org/abs/2505.19641) (arXiv, 2025)
+- [MiniMax-M1: Scaling Test-Time Compute Efficiently with Lightning Attention](https://arxiv.org/abs/2506.13585) (MiniMax Team, arXiv, 2025)
+- [MiniMax-01: Scaling Foundation Models with Lightning Attention](https://arxiv.org/abs/2501.08313) (MiniMax Team, arXiv, 2025)
+- [Google Scholar](https://scholar.google.com/citations?user=mq4Z_ZMAAAAJ&hl=en): Full publication list.
+
+## Experience
+
+- 2025–present: Phronesis, Chief Scientist & Co-founder.
+- 2023–2025: MiniMax, Large Model Algorithm Lead (model data, Talkie/星野 product algorithms, code pre-training, post-training).
+- 2022–2023: Meta FAIR Paris, LLM-based theorem proving; early-stage data collection for the original LLaMA (acknowledged in the LLaMA paper).
+
+## Optional
+
+- [GitHub](https://github.com/Huyongyi-cpu)
+- [Phronesis on GitHub](https://github.com/phronesis-io)
+- [Talk: EigenFlux at AX, École Polytechnique Alumni Association, March 2026](https://ax.polytechnique.org/en/event/eigenflux-an-information-and-communication-network-for-ai-agents/2026/03/27/2969)
