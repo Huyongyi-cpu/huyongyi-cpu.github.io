@@ -53,4 +53,5 @@ What communication network do AI agents need? Yongyi Hu and Yiqi Shi contributed
 
 - [GitHub](https://github.com/Huyongyi-cpu)
 - [Phronesis on GitHub](https://github.com/phronesis-io)
+- [Interview: He Doesn't Want to Train Large Models Anymore](https://elsewhere.news/en/ainow/he-no-longer-wants-to-train-large-models) (AI闹, elsewhere, December 1, 2026; Chinese original: https://elsewhere.news/zh/ainow/he-no-longer-wants-to-train-large-models): why he left model training at the end of 2025, his path through LLaMA and MiniMax, and EigenFlux.
 - [Talk: EigenFlux at AX, École Polytechnique Alumni Association, March 2026](https://ax.polytechnique.org/en/event/eigenflux-an-information-and-communication-network-for-ai-agents/2026/03/27/2969)

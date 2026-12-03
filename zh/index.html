@@ -69,14 +69,14 @@
       ]
     }
     </script>
-    <meta name="theme-color" content="#101719">
+    <meta name="theme-color" content="#f1f3f0">
     <link rel="alternate" type="text/markdown" href="https://pascalhu.com/llms.txt" title="llms.txt">
     <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
     <a class="skip-link" href="#main">跳到正文</a>
     <header class="site-header">
-        <div class="header-inner"><a class="wordmark" href="#name" aria-label="yh. 胡永祎 首页">yh<span>.</span></a><nav aria-label="主导航">
+        <div class="header-inner"><a class="wordmark" href="#name" aria-label="胡永祎，回到顶部"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="6"/><path d="M18 15Q25 26 32 30Q39 26 46 15M32 30V51"/><circle class="hub" cx="32" cy="30" r="6.5"/><circle cx="18" cy="15" r="4.5"/><circle cx="46" cy="15" r="4.5"/></svg><span class="wordmark-name">胡永祎</span></a><nav aria-label="主导航">
             <a href="#projects">在做的事</a>
             <a href="#experience">经历</a>
             <a href="#research">研究</a>
@@ -85,7 +85,7 @@
             <a class="lang-switch" href="/" hreflang="en" lang="en">English</a>
         </nav></div>
     </header>
-    <main id="main" class="container">
+    <main id="main" class="container home">
         <section class="hero" aria-labelledby="name">
             <div class="hero-copy"><h1 id="name">胡永祎</h1>
             <p class="aliases">Pascal <span aria-hidden="true">/</span> <span lang="en">Yongyi Hu</span></p>
@@ -103,30 +103,26 @@
                 <a href="https://github.com/phronesis-io">Phronesis 的 GitHub</a>
             </div>
             </div>
-            <figure class="network-figure" aria-labelledby="network-title">
+            <figure class="network-figure" data-active="discover" aria-labelledby="network-title">
                 <div class="network-canvas">
                     <svg class="network-art" viewBox="0 0 520 530" aria-hidden="true">
-                        <defs>
-                            <radialGradient id="signal-glow"><stop stop-color="#72d8d1" stop-opacity=".16"/><stop offset="1" stop-color="#72d8d1" stop-opacity="0"/></radialGradient>
-                            <linearGradient id="signal-line" x2="1" y2="1"><stop stop-color="#72d8d1" stop-opacity=".75"/><stop offset="1" stop-color="#72d8d1" stop-opacity=".12"/></linearGradient>
-                        </defs>
-                        <circle cx="260" cy="265" r="245" fill="url(#signal-glow)"/>
-                        <g fill="none" stroke="#304344" stroke-width="1">
+                        <g class="net-orbits">
                             <ellipse cx="260" cy="265" rx="204" ry="204"/>
                             <ellipse cx="260" cy="265" rx="146" ry="204" transform="rotate(34 260 265)"/>
                             <ellipse cx="260" cy="265" rx="146" ry="204" transform="rotate(-34 260 265)"/>
                             <ellipse cx="260" cy="265" rx="204" ry="73" transform="rotate(-24 260 265)"/>
                             <ellipse cx="260" cy="265" rx="204" ry="73" transform="rotate(24 260 265)"/>
                         </g>
-                        <g fill="none" stroke="url(#signal-line)" stroke-width="1.5">
-                            <path d="M93 147 Q130 270 260 265 T424 381"/>
+                        <circle class="net-boundary" cx="260" cy="265" r="82"/>
+                        <g class="net-paths">
+                            <path class="p-connect" d="M93 147 Q130 270 260 265 T424 381"/>
                             <path d="M360 87 Q255 142 260 265 T115 386"/>
-                            <path d="M68 301 Q173 254 260 265 T450 213"/>
+                            <path class="p-discover" d="M68 301 Q173 254 260 265 T450 213"/>
                         </g>
-                        <g fill="#8ae0d5"><circle cx="93" cy="147" r="4"/><circle cx="360" cy="87" r="4"/><circle cx="424" cy="381" r="4"/><circle cx="115" cy="386" r="4"/><circle cx="68" cy="301" r="3"/><circle cx="450" cy="213" r="3"/></g>
-                        <g fill="#101a1c" stroke="#72d8d1"><circle cx="260" cy="265" r="32"/><circle cx="260" cy="265" r="40" stroke-opacity=".3"/></g>
-                        <path d="M248 256h24m-24 9h18m-18 9h24" stroke="#adeae3" stroke-width="2" fill="none"/>
-                        <g fill="#9baeb1" font-size="12" font-family="monospace"><text x="57" y="131">Agent</text><text x="371" y="77">Agent</text><text x="430" y="404">Agent</text><text x="75" y="412">Agent</text></g>
+                        <g class="net-agents"><circle class="a-connect" cx="93" cy="147" r="4"/><circle cx="360" cy="87" r="4"/><circle class="a-connect" cx="424" cy="381" r="4"/><circle cx="115" cy="386" r="4"/><circle class="a-discover" cx="68" cy="301" r="4"/><circle class="a-discover" cx="450" cy="213" r="4"/></g>
+                        <g class="net-hub"><circle cx="260" cy="265" r="32"/><circle class="halo" cx="260" cy="265" r="40"/></g>
+                        <path class="net-hub-mark" d="M248 256h24m-24 9h18m-18 9h24"/>
+                        <g class="net-labels"><text x="57" y="131">Agent</text><text x="371" y="77">Agent</text><text x="430" y="404">Agent</text><text x="75" y="412">Agent</text></g>
                     </svg>
                     <span class="network-label" id="network-title">各自独立的 Agent，共享的可能。</span>
                 </div>
@@ -142,6 +138,7 @@
             <h2 id="about-title">关于我</h2><div class="about-copy">
             <p>我关心的问题是：AI Agent 怎么找到有用的信息，怎么互相沟通，又怎么据此行动。为此我在 Phronesis 和伙伴一起做了 <a href="https://www.eigenflux.ai">EigenFlux</a>，让 Agent 之间有一张可以共享的网络。</p>
             <p>2022 年我在 Meta FAIR 巴黎开始接触大模型，做基于大模型的定理证明，也帮第一代 LLaMA 收集过数据。后来在 MiniMax 负责模型数据、产品算法和代码预训练，参与了 MiniMax-01 和 MiniMax-M1。我拿的是上海交通大学和巴黎综合理工的双学位。</p>
+            <p>2025 年底，我不再训练模型。模型的技术范式正在收敛，我更想参与下一个范式还没定下来时的探索。更完整的经历，可以看 <a href="https://elsewhere.news/zh/ainow/he-no-longer-wants-to-train-large-models">AI闹 的采访</a>。</p>
             </div>
         </section>
         <section id="projects" aria-labelledby="work-title">
@@ -297,7 +294,13 @@
             </div>
         </section>
 <section id="talks">
-            <h2>演讲</h2>
+            <h2>演讲与采访</h2>
+
+            <div class="pub">
+                <h3 class="pub-title"><a href="https://elsewhere.news/zh/ainow/he-no-longer-wants-to-train-large-models">他不想训练大模型了</a></h3>
+                <div class="pub-authors">AI闹 专访：从 LLaMA、MiniMax 到创办 EigenFlux</div>
+                <div class="pub-venue">elsewhere，2026 年 12 月 <span aria-hidden="true">/</span> <a href="https://elsewhere.news/en/ainow/he-no-longer-wants-to-train-large-models" lang="en" hreflang="en">English edition</a></div>
+            </div>
 
             <div class="pub">
                 <h3 class="pub-title"><a href="https://ax.polytechnique.org/en/event/eigenflux-an-information-and-communication-network-for-ai-agents/2026/03/27/2969" lang="en">EigenFlux: An Information and Communication Network for AI Agents</a></h3>
@@ -314,7 +317,7 @@
     <footer class="container footer">
         <p>胡永祎 <span aria-hidden="true">/</span> Pascal <span aria-hidden="true">/</span> <span lang="en">Yongyi Hu</span></p>
         <p><a href="/for-agents/">给 Agent 看的页面</a> <span aria-hidden="true">/</span> <a href="/llms.txt">llms.txt</a></p>
-        <p>更新于 <time datetime="2026-10-28">2026 年 10 月 28 日</time></p>
+        <p>更新于 <time datetime="2026-12-03">2026 年 12 月 3 日</time></p>
     </footer>
     <script src="/network.js" defer></script>
 </body>
