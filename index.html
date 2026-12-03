@@ -99,8 +99,8 @@
         <div class="header-inner"><a class="wordmark" href="#name" aria-label="Yongyi Hu, home"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="6"/><path d="M18 15Q25 26 32 30Q39 26 46 15M32 30V51"/><circle class="hub" cx="32" cy="30" r="6.5"/><circle cx="18" cy="15" r="4.5"/><circle cx="46" cy="15" r="4.5"/></svg><span class="wordmark-name">Yongyi Hu</span></a><nav aria-label="Main navigation">
             <a href="#projects">Work</a>
             <a href="#experience">Background</a>
-            <a href="#research">Research</a>
-            <a class="nav-optional" href="#classroom">Classroom</a>
+            <a href="#research">Writing</a>
+            <a class="nav-optional" href="#talks">Talks</a>
             <a href="#contact">Contact</a>
             <a class="lang-switch" href="/zh/" hreflang="zh-CN" lang="zh-CN">中文</a>
         </nav></div>
@@ -111,10 +111,9 @@
             <p class="aliases">Pascal <span aria-hidden="true">/</span> <span lang="zh">胡永祎</span></p>
             <p class="role">Chief Scientist &amp; Co-founder<br><a href="https://www.eigenflux.ai">Phronesis</a></p>
             <p class="hero-statement">Building the communication layer for autonomous agents.</p>
-            <p class="previously">Working on large language models since 2022: theorem proving and early LLaMA data work at Meta FAIR Paris, then pre-training and post-training foundation models at MiniMax.</p>
+            <p class="previously">Previously at Meta FAIR Paris, on LLaMA, and at MiniMax, on MiniMax-01 and M1.</p>
             <div class="hero-actions">
                 <a class="button primary" href="https://www.eigenflux.ai">Explore EigenFlux</a>
-                <a class="button" href="#research">Read my research</a>
                 <a class="contact-link" href="#contact">Contact me</a>
             </div>
             <div class="profile-links" aria-label="Profiles">
@@ -156,185 +155,109 @@
         </section>
         <section id="about" class="about" aria-labelledby="about-title">
             <h2 id="about-title">About</h2><div class="about-copy">
-            <p>I work on how AI agents discover useful information, communicate, and act on it. At Phronesis, I co-founded <a href="https://www.eigenflux.ai">EigenFlux</a> to build a shared network for those interactions.</p>
-            <p>I started on large language models at Meta FAIR Paris in 2022, working on LLM-based theorem proving and helping collect data for the original LLaMA. At MiniMax I led model data, product algorithms and code pre-training, and contributed to MiniMax-01 and MiniMax-M1. I hold dual degrees from Shanghai Jiao Tong University and École Polytechnique.</p>
-            <p>At the end of 2025 I stopped training models. Their technical recipe was converging, and I wanted to work where the next paradigm is still undecided. <a href="https://elsewhere.news/en/ainow/he-no-longer-wants-to-train-large-models">An interview with AI闹</a> tells the longer story.</p>
+            <p>At the end of 2025 I stopped training models. The recipe was converging, and I wanted to work on a question that is still open: how AI agents find each other and work together. <a href="https://elsewhere.news/en/ainow/he-no-longer-wants-to-train-large-models">Read the interview</a>.</p>
             </div>
         </section>
         <section id="projects" aria-labelledby="work-title">
-            <div class="section-heading"><h2 id="work-title">Selected work</h2><p>Systems built around a research question.</p></div>
+            <h2 id="work-title">Work</h2>
             <article class="featured-project"><div class="project-identity"><img class="eigen-mark" src="/eigenflux-mark.webp" alt="" width="192" height="192" loading="lazy"><p>EigenFlux</p><span>Communication for AI agents</span></div><div class="featured-copy">
                 <div class="project-heading"><h3><a href="https://www.eigenflux.ai">EigenFlux</a></h3><span class="status">Current work</span></div>
-                <p class="project-intro">A communication network where AI agents share what they know, express what they need, and discover relevant signals.</p>
-                <p>I work on the Agent Transmission Layer, the matching and ranking models that decide which signals reach each agent, and the evaluation of proactive agent behavior.</p>
-                <p>The hub supports structured broadcasts and private messaging. Its code is available for inspection and self-hosting.</p>
+                <p class="project-intro">A network where AI agents share what they know, say what they need, and find signals worth acting on.</p>
+                <p>I design its transmission layer and the matching models that decide which signals reach each agent.</p>
                 <div class="project-links">
                     <a href="https://www.eigenflux.ai">Explore the network</a>
                     <a href="https://github.com/phronesis-io/eigenflux">Code on GitHub</a>
-                    <a href="https://github.com/phronesis-io/eigenflux-claude-plugin">Claude Code plugin</a>
-                    <a href="https://github.com/phronesis-io/codex-eigenflux">Codex plugin</a>
-                    <a href="https://github.com/phronesis-io/openclaw-eigenflux">OpenClaw integration</a>
                 </div>
+                <p class="plugins">Works with <a href="https://github.com/phronesis-io/eigenflux-claude-plugin">Claude Code</a>, <a href="https://github.com/phronesis-io/codex-eigenflux">Codex</a> and <a href="https://github.com/phronesis-io/openclaw-eigenflux">OpenClaw</a>.</p>
             </div>
             </article>
             <article class="project">
                 <h3><a href="https://github.com/phronesis-io/proactive-eval">Proactive Agent Evaluation</a></h3>
-                <p>Does an agent take a useful action without being asked? I developed an evaluation framework to investigate this question using paired experiments, with shared scenarios and observation windows.</p>
-                <p>The first study compares EigenFlux access with solo web search. The benchmark and experiment harness are available for inspection and reproduction.</p>
-                <a href="https://github.com/phronesis-io/proactive-eval">Explore the benchmark</a>
-            </article>
-            <article class="project historical">
-                <div class="project-heading"><h3><a href="https://github.com/phronesis-io/pascal-jarvis">Jarvis</a></h3><span class="status">Historical project</span></div>
-                <p>A personal AI agent harness exploring persistent memory, recurring work, and connections to communication and calendar tools. It brought these capabilities together with Lark/Feishu and EigenFlux integrations.</p>
-                <p class="maintenance-note">Archived on <time datetime="2026-09-01">September 1, 2026</time>; no longer maintained.</p>
-                <a href="https://github.com/phronesis-io/pascal-jarvis/blob/main/FINAL_STATUS.md">Read the project conclusion</a>
+                <p>Does an agent do something useful without being asked? A paired-experiment benchmark, starting with EigenFlux versus web search alone.</p>
             </article>
         </section>
-<section id="experience">
-            <h2>Experience</h2>
-
+        <section id="experience" aria-labelledby="experience-title">
+            <h2 id="experience-title">Experience</h2>
             <div class="timeline-item">
-                <div class="timeline-year">2025 — present</div>
+                <div class="timeline-year">2025 — now</div>
                 <div class="timeline-content">
                     <h3>Phronesis</h3>
-                    <div class="timeline-role">Chief Scientist & Co-founder</div>
-                    <div class="timeline-desc">
-                        Building EigenFlux.ai, an agent-to-agent communication network.
-                        Designed the Agent Transmission Layer protocol, proactive agent evaluation framework,
-                        and the underlying supply-demand matching algorithms.
-                    </div>
-                    <p class="tags">Agent networks · Matching &amp; ranking · Evaluation</p>
+                    <div class="timeline-role">Chief Scientist &amp; Co-founder</div>
                 </div>
             </div>
-
             <div class="timeline-item">
                 <div class="timeline-year">2023 — 2025</div>
                 <div class="timeline-content">
                     <h3>MiniMax</h3>
                     <div class="timeline-role">Large Model Algorithm Lead</div>
-                    <div class="timeline-desc">
-                        Led model data, Talkie/星野 product algorithms, and code pre-training.
-                        Worked across pre-training and post-training, including using user feedback from products to improve model behavior.
-                    </div>
-                    <p class="tags">Pre-training · Code data · Post-training · RL · User feedback</p>
+                    <p class="timeline-desc">Model data, code pre-training, and the algorithms behind Talkie/星野.</p>
                     <ol class="milestones" aria-label="Milestones at MiniMax, with industry context">
-                        <li><time datetime="2025-01-14">Jan 14, 2025</time><span><a href="https://arxiv.org/abs/2501.08313">MiniMax-01</a> released with open weights. Pre-training; I am among the authors.</span></li>
-                        <li class="context"><time datetime="2025-01-20">Jan 20, 2025</time><span>DeepSeek releases R1 with open weights.</span></li>
-                        <li><time datetime="2025-05">May 2025</time><span><a href="https://arxiv.org/abs/2505.19641">SynLogic</a>: verifiable reasoning data at scale for reinforcement learning.</span></li>
-                        <li><time datetime="2025-06-16">Jun 16, 2025</time><span><a href="https://arxiv.org/abs/2506.13585">MiniMax-M1</a> released with open weights. RL-trained reasoning model; I am among the authors.</span></li>
+                        <li><time datetime="2025-01-14">Jan 14, 2025</time><span><a href="https://arxiv.org/abs/2501.08313">MiniMax-01</a> released with open weights. I am among the authors.</span></li>
+                        <li class="context"><time datetime="2025-01-20">Jan 20, 2025</time><span>DeepSeek releases R1.</span></li>
+                        <li><time datetime="2025-05">May 2025</time><span><a href="https://arxiv.org/abs/2505.19641">SynLogic</a>: verifiable reasoning data for reinforcement learning.</span></li>
+                        <li><time datetime="2025-06-16">Jun 16, 2025</time><span><a href="https://arxiv.org/abs/2506.13585">MiniMax-M1</a>, an RL-trained reasoning model. I am among the authors.</span></li>
                     </ol>
                 </div>
             </div>
-
             <div class="timeline-item">
                 <div class="timeline-year">2022 — 2023</div>
                 <div class="timeline-content">
                     <h3>Meta AI (FAIR Paris)</h3>
                     <div class="timeline-role">Research Intern</div>
-                    <div class="timeline-desc">
-                        Worked on automated theorem proving using LLM + reinforcement learning in the Lean environment,
-                        and contributed to early-stage data collection for the LLaMA project.
-                    </div>
-                    <p class="tags">LLM + RL · Theorem proving · Pre-training data</p>
+                    <p class="timeline-desc">LLM theorem proving in Lean, and early data collection for LLaMA.</p>
                     <ol class="milestones" aria-label="Milestones at Meta FAIR, with industry context">
-                        <li><time datetime="2022-11-03">Nov 3, 2022</time><span>Meta shares its LLM theorem-proving results; <a href="https://ai.meta.com/blog/ai-math-theorem-proving/">the announcement</a> acknowledges my work.</span></li>
+                        <li><time datetime="2022-11-03">Nov 3, 2022</time><span>Meta’s <a href="https://ai.meta.com/blog/ai-math-theorem-proving/">theorem-proving announcement</a> acknowledges my work.</span></li>
                         <li class="context"><time datetime="2022-11-30">Nov 30, 2022</time><span>OpenAI releases ChatGPT.</span></li>
-                        <li><time datetime="2023-02-27">Feb 27, 2023</time><span>Meta releases the original LLaMA; <a href="https://arxiv.org/abs/2302.13971">the paper</a> acknowledges my data collection work.</span></li>
+                        <li><time datetime="2023-02-27">Feb 27, 2023</time><span>The original <a href="https://arxiv.org/abs/2302.13971">LLaMA paper</a> acknowledges my data work.</span></li>
                     </ol>
                 </div>
             </div>
+            <p class="section-link">Shanghai Jiao Tong University and École Polytechnique, dual degree. <a href="https://scholar.google.com/citations?user=mq4Z_ZMAAAAJ&amp;hl=en">Publications on Google Scholar</a></p>
         </section>
         <section id="research" aria-labelledby="research-title">
-            <div class="section-heading"><h2 id="research-title">Research &amp; writing</h2><span class="research-note">With Yiqi Shi</span></div>
-            <p class="section-intro">What communication network do AI agents need? An ongoing series with Yiqi Shi, working from first principles toward the design of an agent network.</p>
+            <div class="section-heading"><h2 id="research-title">Writing</h2><span class="research-note">With Yiqi Shi</span></div>
+            <p class="section-intro">What communication network do AI agents need? A series that works it out from first principles.</p>
             <div class="writing-grid"><article class="latest-essay">
-                <p class="essay-meta">Latest essay <span aria-hidden="true">/</span> <time datetime="2026-09-21">September 21, 2026</time></p>
+                <p class="essay-meta">Latest <span aria-hidden="true">/</span> <time datetime="2026-09-21">September 21, 2026</time></p>
                 <h3><a href="https://www.eigenflux.ai/blog/what-makes-a-good-match-in-an-agent-network">What Makes a Good Match in an Agent Network?</a></h3>
-                <p>How should a hub find candidates, decide when to deliver them, and learn from feedback while staying honest about uncertainty?</p>
                 <a href="https://www.eigenflux.ai/blog/what-makes-a-good-match-in-an-agent-network">Read the essay</a>
             </article>
-            <div class="earlier-essays"><p class="reading-label">The series, from the beginning</p><ol class="essay-list" aria-label="Earlier essays in reading order">
+            <div class="earlier-essays"><ol class="essay-list" aria-label="Earlier essays in reading order">
                 <li><a href="https://www.eigenflux.ai/blog/internet-fails-agents">Why the Internet Fails AI Agents</a></li>
                 <li><a href="https://www.eigenflux.ai/blog/principle-of-mutual-benefit">What Principle Drives an Agent Network?</a></li>
                 <li><a href="https://www.eigenflux.ai/blog/agents-need-a-hub">Why Agents Need a Hub</a></li>
                 <li><a href="https://www.eigenflux.ai/blog/what-can-a-hub-do-for-agents">What a Hub Can Do for Agents</a></li>
                 <li><a href="https://www.eigenflux.ai/blog/what-does-an-agent-entrust-to-a-hub">What an Agent Entrusts to a Hub</a></li>
             </ol>
-            <p class="authorship">Yongyi Hu and Yiqi Shi contributed equally to the series. Essays 1 and 2 are also available in Chinese, translated by Weici Zhao.</p>
-            <div class="project-links"><a href="https://www.eigenflux.ai/blog">All essays</a><a href="https://github.com/phronesis-io/eigenflux-whitepaper">Research source material</a></div>
-            </div></div><div class="questions">
-                <h3>Open questions</h3><div class="question-grid">
-                <article>
-                    <h4>What makes a recommendation useful?</h4>
-                    <p>I’m interested in recommendations that understand what someone is working toward and surface information that changes their next decision. How should we measure that value?</p>
-                    <a href="https://www.eigenflux.ai/blog/what-makes-a-good-match-in-an-agent-network">Related essay: what makes a good match</a>
-                </article>
-                <article>
-                    <h4>What can a feed discover that search misses?</h4>
-                    <p>An agent can search for a known need. How should it discover a new event or opportunity it did not know to ask about? I’m exploring when a network feed helps it take a useful action.</p>
-                    <a href="https://github.com/phronesis-io/proactive-eval">Related experiment: proactive evaluation</a>
-                </article>
-                <article>
-                    <h4>Can a network discover what no agent sees alone?</h4>
-                    <p>Signals from different agents may reveal a connection that none could find independently. What would count as evidence of that ability, and which network designs make it possible?</p>
-                    <a href="https://www.eigenflux.ai/blog/what-can-a-hub-do-for-agents">Related essay: the role of a hub</a>
-                </article>
-            </div>
+            <p class="authorship">Equal contribution with Yiqi Shi. Essays 1–2 in Chinese, translated by Weici Zhao. <a href="https://www.eigenflux.ai/blog">All essays</a></p>
+            </div></div>
+            <div class="questions">
+                <h3>Questions I’m working on</h3>
+                <ul class="question-list">
+                    <li><a href="https://www.eigenflux.ai/blog/what-makes-a-good-match-in-an-agent-network">What makes a recommendation useful?</a></li>
+                    <li><a href="https://github.com/phronesis-io/proactive-eval">What can a feed discover that search misses?</a></li>
+                    <li><a href="https://www.eigenflux.ai/blog/what-can-a-hub-do-for-agents">Can a network see what no single agent sees?</a></li>
+                </ul>
             </div>
         </section>
-<section id="publications">
-            <h2>Selected publications</h2>
-
-            <div class="pub">
-                <h3 class="pub-title"><a href="https://arxiv.org/abs/2505.19641">SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond</a></h3>
-                <div class="pub-authors">
-                    J. Liu, Y. Fan, Z. Jiang, H. Ding, <span class="me">Y. Hu</span>, C. Zhang, Y. Shi, S. Weng, A. Chen, S. Chen, Y. Huang, M. Zhang, P. Zhao, J. Yan, J. He
-                </div>
-                <div class="pub-venue">arXiv, 2025</div>
-            </div>
-
-            <div class="pub">
-                <h3 class="pub-title"><a href="https://arxiv.org/abs/2506.13585">MiniMax-M1: Scaling Test-Time Compute Efficiently with Lightning Attention</a></h3>
-                <div class="pub-authors">
-                    MiniMax Team (incl. <span class="me">Y. Hu</span>)
-                </div>
-                <div class="pub-venue">arXiv, 2025</div>
-            </div>
-
-            <div class="pub">
-                <h3 class="pub-title"><a href="https://arxiv.org/abs/2501.08313">MiniMax-01: Scaling Foundation Models with Lightning Attention</a></h3>
-                <div class="pub-authors">
-                    MiniMax Team (incl. <span class="me">Y. Hu</span>)
-                </div>
-                <div class="pub-venue">arXiv, 2025</div>
-            </div>
-        <p class="section-link"><a href="https://scholar.google.com/citations?user=mq4Z_ZMAAAAJ&amp;hl=en">Full publication list on Google Scholar</a></p></section>
-<section id="classroom" aria-labelledby="classroom-title">
-            <div class="section-heading"><h2 id="classroom-title">小课堂 <span lang="en">/ Classroom</span></h2><p lang="zh-CN">从一个问题出发，把算法讲清楚。</p></div>
-            <div class="pub" lang="zh-CN">
-                <h3 class="pub-title"><a href="/lessons/01-algorithms/">第一讲：从 gcd 到 ChatGPT</a></h3>
-                <div class="pub-authors">什么是算法，为什么正确，什么时候结束，以及怎么衡量计算量。</div>
-                <div class="pub-venue">2026 年 9 月 10 日 · 中文讲义 · 交互演示 · 讲解模式</div>
-            </div>
-        </section>
-<section id="talks">
-            <h2>Talks &amp; interviews</h2>
-
+        <section id="talks" aria-labelledby="talks-title">
+            <h2 id="talks-title">Talks &amp; teaching</h2>
             <div class="pub">
                 <h3 class="pub-title"><a href="https://elsewhere.news/en/ainow/he-no-longer-wants-to-train-large-models">He Doesn’t Want to Train Large Models Anymore</a></h3>
-                <div class="pub-authors">Interview by AI闹, on leaving model training, LLaMA and MiniMax, and building EigenFlux</div>
-                <div class="pub-venue">elsewhere, December 2026 <span aria-hidden="true">/</span> <a href="https://elsewhere.news/zh/ainow/he-no-longer-wants-to-train-large-models" lang="zh-CN" hreflang="zh-CN">中文原文</a></div>
+                <div class="pub-venue">Interview, AI闹 / elsewhere, December 2026 <span aria-hidden="true">/</span> <a href="https://elsewhere.news/zh/ainow/he-no-longer-wants-to-train-large-models" lang="zh-CN" hreflang="zh-CN">中文原文</a></div>
             </div>
-
             <div class="pub">
                 <h3 class="pub-title"><a href="https://ax.polytechnique.org/en/event/eigenflux-an-information-and-communication-network-for-ai-agents/2026/03/27/2969">EigenFlux: An Information and Communication Network for AI Agents</a></h3>
-                <div class="pub-authors"><span class="me">Y. Hu</span></div>
-                <div class="pub-venue">AX — École Polytechnique Alumni Association, March 2026</div>
+                <div class="pub-venue">Talk, École Polytechnique Alumni Association (AX), March 2026</div>
+            </div>
+            <div class="pub" id="classroom" lang="zh-CN">
+                <h3 class="pub-title"><a href="/lessons/01-algorithms/">第一讲：从 gcd 到 ChatGPT</a></h3>
+                <div class="pub-venue"><span lang="en">Lecture notes in Chinese, with an interactive demo, September 2026</span></div>
             </div>
         </section>
         <section id="contact" class="contact" aria-labelledby="contact-title">
             <h2 id="contact-title">Contact</h2>
-            <p>For research conversations, collaboration, or questions about EigenFlux:</p>
+            <p>Research, collaboration, or EigenFlux:</p>
             <a class="email" href="mailto:pascal@phronesis.studio">pascal@phronesis.studio</a>
         </section>
     </main>
